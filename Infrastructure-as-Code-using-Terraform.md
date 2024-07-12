@@ -70,4 +70,15 @@ Terraform has several provisioners which are built-in while providers are discov
 ![TF Arch](https://github.com/rajeshamdev/terraform/blob/main/images/TerraformHighLevelArch.png)
 
 
-## terraform init
+# terraform init
+
+ * This is the first step we should use while working with Terraform. And, this is the first command that should be run after writing a Terraform configuration
+ * Each time a new provider is configured, Terraform must initialize the provider before it can be used.
+ * Initialization downloads and installs the provider's plugin so that it can later be used.
+ * When Terraform init is run, Terraform reads configuration files in the working directory to determine which plugins are necessary
+ * It searches for installed plugins in several locations and sometimes downloads additional plugin
+ * Decides plug-in versions to use and also writes a lock file to ensure Terraform will use the same plug-in versions in this directory until Terraform init is run again.
+ * For purposes of discovery, Terraform plugins behave in one of the three ways:
+      * Built-in provisioners, they are always available and are included in Terraform binary.
+      * Providers distributed by Hashicorp. They are automatically downloaded if not already installed
+      * Third party providers and provisioners must be manually installed.
