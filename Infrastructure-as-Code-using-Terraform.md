@@ -15,7 +15,7 @@
 1. Define and provision infrastructure using Hashicorp Configuration Language (HCF) or JSON
 1. Written in Go programming language
 1. 1.5 or lower versions are MPL 2.0 (Mozilla Public License v2.0). 1.6 and higher is BSL (Business Source License v1.1).
-1. Specifically designed for cloud infra management. To provision/manage, compute, network, load balancers, container orchestration etc.
+1. Specifically designed for cloud infra management. To provision/manage compute, network, load balancers, container orchestration etc.
 
 
 **Provisioning Tools Vs Config Management tools**
