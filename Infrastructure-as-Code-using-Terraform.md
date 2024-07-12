@@ -39,7 +39,7 @@
 Provisioning tools are used to provision the infrastructure. Where as  config management tools are used to config `running` systems after provisioning.
 
 
-## Terraform Architecture
+# Terraform Architecture
 
 It has Terraform Core and Terraform plugins for providers/Provisioners (such as AWS, Azure, GCP, bash etc). Terraform talks to Plugins using RPCs. Plugins talk to Cloud providers using respective SDKs.
 
