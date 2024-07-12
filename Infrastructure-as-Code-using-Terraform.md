@@ -114,3 +114,21 @@ Terraform has several provisioners which are built-in while providers are discov
     }
     $ export AWS_SHARED_CREDENTIALs_FILE="/terraform/aws/creds"
 
+
+## Provider Meta - Arguments
+
+    provider "aws" {
+        region  = "us-east-1"
+        version = "~> 3.0"  # Example constraint: Any version in the 3.x range
+    }
+
+
+    terraform {
+        required_providers {
+            aws = {
+                source  = "hashicorp/aws"
+                version = "~> 3.0"  # Example constraint: Any version in the 3.x range
+            }
+     }
+}
+
