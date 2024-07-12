@@ -43,13 +43,13 @@ Provisioning tools are used to provision the infrastructure. Where as  config ma
 
 Terraform has Terraform Core and Terraform plugins for providers/Provisioners (such as AWS, Azure, GCP, bash etc). Terraform talks to Plugins using RPCs. Plugins talk to Cloud providers using respective SDKs.
 
-Terraform core primary responsibilities of Terraform core are as follows:
+**Terraform core primary responsibilities are:**
  * Infrastructure as code, which is basically reading an interpolating configuration files and modules
  * Resource state management
  * Construction of the Resource Graph. Terraform's core is responsible for reading configuration and building the dependency graph. It relies heavily on modern graph theory for managing the dependencies. Terraform builds a dependency graph from the Terraform configuration and walks this graph to generate plans, refresh these states and more. Terraform builds a graph to model the relationships between resources so operators can safely manage and change infrastructure resources across bare metal infrastructure as service providers, platform as service providers and also with software service providers
  * Finally, communication with the plugins over RPC.
 
-Terraform plugins:
+**Terraform plugins:**
  * Plugins are external single static binaries
  * During the planning and applying phases, Terraform's core communicates with these plugins via an RPC interface.
  * Terraform plugins are written in Go and are executable binaries invoked by Terraform core over RPC
