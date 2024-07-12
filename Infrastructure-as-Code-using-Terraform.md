@@ -132,3 +132,6 @@ Terraform has several provisioners which are built-in while providers are discov
      }
 }
 
+Refer : [ARS List of Aruguments](https://registry.terraform.io/providers/hashicorp/aws/latest/docs)
+
+
