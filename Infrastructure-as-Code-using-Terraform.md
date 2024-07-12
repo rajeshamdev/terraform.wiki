@@ -84,7 +84,7 @@ Terraform has several provisioners which are built-in while providers are discov
       * Third party providers and provisioners must be manually installed.
 
 
-# Providers and resources
+# Providers
 
      provider "aws" {
 
@@ -133,5 +133,13 @@ Terraform has several provisioners which are built-in while providers are discov
 }
 
 Refer : [AWS list of arguments](https://registry.terraform.io/providers/hashicorp/aws/latest/docs)
+
+
+# Resources
+
+Resouce block describes one or more infrastructure objects such as VPC, EC2 instance, s3 etc. Resources work in conjunction with providers.
+Resource type and name together serve as an identifier for a given resource and must be unique within scope.
+
+
 
 
