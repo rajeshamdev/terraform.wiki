@@ -94,7 +94,9 @@ Terraform has several provisioners which are built-in while providers are discov
 
      }
 
-## Static Credentials, env variables
+## Static Credentials, env variables, and Shared credential file
+
+    By default $HOME/.aws/credentials
 
     provider "aws" {
         region = "us-east-2"
@@ -106,5 +108,9 @@ Terraform has several provisioners which are built-in while providers are discov
     $ export AWS_SECRET_ACCESS_KEY="BETA"
 
 
-
+    provider "was {
+        region = "us-east-2"
+        shared_credentials_file = "/terraform/aws/creds"
+    }
+    $ export AWS_SHARED_CREDENTIALs_FILE="/terraform/aws/creds"
 
