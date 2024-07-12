@@ -10,7 +10,7 @@
 
 
 
-**Terraform:**
+# Terraform
 
 1. Define and provision infrastructure using Hashicorp Configuration Language (HCF) or JSON
 1. Written in Go programming language
@@ -21,6 +21,7 @@
 
 1. Terraform is masteless. Terraform communicates with cloud provides using the cloud provider APIs. Chef, Puppet, and SaltStack require a master server for storing the infrastructure status.
 
+1. Terraform follows a stateful management approach. It tracks the resources it is managing in the Cloud. The state of the infrastructure contains thorough information about the provision infrastructure and its various configurations. It is a collection of elements that define the infrastructure. Terraform saves the configuration in a state file called **"terraform.tstate"** locally or can be stored remotely for team environment.
 
 
 **Provisioning Tools Vs Config Management tools**
