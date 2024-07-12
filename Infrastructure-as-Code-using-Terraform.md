@@ -140,6 +140,22 @@ Refer : [AWS list of arguments](https://registry.terraform.io/providers/hashicor
 Resouce block describes one or more infrastructure objects such as VPC, EC2 instance, s3 etc. Resources work in conjunction with providers.
 Resource type and name together serve as an identifier for a given resource and must be unique within scope.
 
+## Resource Meta Arguments
+
+`count, depends_on and for_each` are example of meta argument.
+
+
+    resouce "resource_type" "name" {
+        count = 4
+        ami = "ami"
+
+        tags = {
+            Name = "Server ${count.index}"
+        }
+    }
+
+    
+
 
 
 
