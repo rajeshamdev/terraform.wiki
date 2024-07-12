@@ -82,3 +82,15 @@ Terraform has several provisioners which are built-in while providers are discov
       * Built-in provisioners, they are always available and are included in Terraform binary.
       * Providers distributed by Hashicorp. They are automatically downloaded if not already installed
       * Third party providers and provisioners must be manually installed.
+
+
+# Providers and resources
+
+     provider "was" {
+
+     }
+
+     resource "resource_type" "name" {
+
+     }
+
