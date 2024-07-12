@@ -8,7 +8,7 @@
 | Puppet       | Google Cloud Deployment Manager |
 
 
-# Terraform
+# Terraform Intro
 
 1. Define and provision infrastructure using Hashicorp Configuration Language (HCF) or JSON
 
@@ -38,6 +38,32 @@
 
 Provisioning tools are used to provision the infrastructure. Where as  config management tools are used to config `running` systems after provisioning.
 
+Terraform core primary responsibilities of Terraform core are as follows:
+ * Infrastructure as code, which is basically reading an interpolating configuration files and modules
+ * Resource state management
+ * Construction of the Resource Graph. Terraform's core is responsible for reading configuration and building the dependency graph. It relies heavily on modern graph theory for managing the dependencies. Terraform builds a dependency graph from the Terraform configuration and walks this graph to generate plans, refresh these states and more. Terraform builds a graph to model the relationships between resources so operators can safely manage and change infrastructure resources across bare metal infrastructure as service providers, platform as service providers and also with software service providers
+ * Finally, communication with the plugins over RPC.
 
+Terraform plugins:
+ * Plugins are external single static binaries
+ * During the planning and applying phases, Terraform's core communicates with these plugins via an RPC interface.
+ * Terraform plugins are written in Go and are executable binaries invoked by Terraform core over RPC
+ * Each plugin exposes an implementation for a specific service provider, such as AWS or provisioners such as Bash.
+ * All providers and provisional using Terraform configurations are plugins. They are executed as a separate process and they communicate with the main Terraform binary over an RPC interface
+
+
+Terraform has several provisioners which are built-in while providers are discovered dynamically as needed. The Terraform core provides a high level framework that abstracts away the details of plugin discovery and RPC communication so developers do not need to manage either of them. Terraform plugins are responsible for the domain-specific implementation of their type. The primary responsibilities of provider plugins are:
+ * Initialization of any included libraries used to make the API calls
+ * Authentication with the infrastructure provider
+
+The primary responsibilities of provisional plugins are executing commands or scripts on the designated resources after creation or upon destruction.
+
+
+
+
+
+## Terraform Architecture
+
+It has Terraform Core and Terraform plugins for providers/Provisioners (such as AWS, Azure, GCP, bash etc). Terraform talks to Plugins using RPCs. Plugins talk to Cloud providers using respective SDKs.
 
 
