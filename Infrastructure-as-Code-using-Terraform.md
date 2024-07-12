@@ -57,11 +57,13 @@ Terraform has Terraform Core and Terraform plugins for providers/Provisioners (s
  * All providers and provisional using Terraform configurations are plugins. They are executed as a separate process and they communicate with the main Terraform binary over an RPC interface
 
 
-Terraform has several provisioners which are built-in while providers are discovered dynamically as needed. The Terraform core provides a high level framework that abstracts away the details of plugin discovery and RPC communication so developers do not need to manage either of them. Terraform plugins are responsible for the domain-specific implementation of their type. The primary responsibilities of provider plugins are:
+Terraform has several provisioners which are built-in while providers are discovered dynamically as needed. The Terraform core provides a high level framework that abstracts away the details of plugin discovery and RPC communication so developers do not need to manage either of them. Terraform plugins are responsible for the domain-specific implementation of their type.
+
+**The primary responsibilities of provider plugins are**:
  * Initialization of any included libraries used to make the API calls
  * Authentication with the infrastructure provider
  * Define resources that map to specific service
 
-The primary responsibilities of provisional plugins:
+**The primary responsibilities of provisional plugins:**
  * Executing commands or scripts on the designated resources after creation or upon destruction.
 
