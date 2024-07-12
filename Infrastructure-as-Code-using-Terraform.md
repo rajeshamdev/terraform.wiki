@@ -8,6 +8,8 @@
 | Puppet       | Google Cloud Deployment Manager |
 
 
+
+
 **Terraform:**
 
 1. Define and provision infrastructure using Hashicorp Configuration Language (HCF) or JSON
