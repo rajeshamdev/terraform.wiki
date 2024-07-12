@@ -68,3 +68,6 @@ Terraform has several provisioners which are built-in while providers are discov
  * Executing commands or scripts on the designated resources after creation or upon destruction.
 
 ![TF Arch](https://github.com/rajeshamdev/terraform/blob/main/images/TerraformHighLevelArch.png)
+
+
+## terraform init
