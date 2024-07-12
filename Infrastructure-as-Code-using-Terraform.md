@@ -86,7 +86,7 @@ Terraform has several provisioners which are built-in while providers are discov
 
 # Providers and resources
 
-     provider "was" {
+     provider "aws" {
 
      }
 
