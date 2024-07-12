@@ -38,6 +38,11 @@
 
 Provisioning tools are used to provision the infrastructure. Where as  config management tools are used to config `running` systems after provisioning.
 
+
+## Terraform Architecture
+
+It has Terraform Core and Terraform plugins for providers/Provisioners (such as AWS, Azure, GCP, bash etc). Terraform talks to Plugins using RPCs. Plugins talk to Cloud providers using respective SDKs.
+
 Terraform core primary responsibilities of Terraform core are as follows:
  * Infrastructure as code, which is basically reading an interpolating configuration files and modules
  * Resource state management
@@ -57,13 +62,3 @@ Terraform has several provisioners which are built-in while providers are discov
  * Authentication with the infrastructure provider
 
 The primary responsibilities of provisional plugins are executing commands or scripts on the designated resources after creation or upon destruction.
-
-
-
-
-
-## Terraform Architecture
-
-It has Terraform Core and Terraform plugins for providers/Provisioners (such as AWS, Azure, GCP, bash etc). Terraform talks to Plugins using RPCs. Plugins talk to Cloud providers using respective SDKs.
-
-
