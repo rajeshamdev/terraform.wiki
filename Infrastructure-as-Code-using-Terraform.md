@@ -11,11 +11,16 @@
 # Terraform
 
 1. Define and provision infrastructure using Hashicorp Configuration Language (HCF) or JSON
+
 1. Written in Go programming language
-1. 1.5 or lower versions are MPL 2.0 (Mozilla Public License v2.0). 1.6 and higher is BSL (Business Source License v1.1).
+
+1. 1.5 or lower versions are MPL 2.0 (Mozilla Public License v2.0). 1.6 and higher is BSL (Business Source License v1.1). OpenTofu is an option if BSL is a concern.
+
 1. Specifically designed for cloud infra management. To provision/manage compute, network, load balancers, container orchestration etc.
-1. Provides support for immutable environments. Example: For every change - a new server is created and traffic is redirected to that server.
-1. Terraform, CloudFormation, SaltStack, and Puppet encourage a more declarative style where you write code that specifies your desired end state, and the IaC tool itself is responsible for figuring out how to achieve that state. Chef and Ansible encourage a procedural style where you write code that specifies, step-by-step, how to achieve some desired end state.
+
+1. Provides support for immutable environments. Example: For every change - a new server is created and traffic is redirected to that server
+
+1. Terraform, CloudFormation, SaltStack, and Puppet encourage a more declarative style where you write code that specifies your desired end state, and the IaC tool itself is responsible for figuring out how to achieve that state. Chef and Ansible encourage a procedural style where you write code that specifies, step-by-step, how to achieve some desired end state
 
 1. Terraform is masteless. Terraform communicates with cloud provides using the cloud provider APIs. Chef, Puppet, and SaltStack require a master server for storing the infrastructure status.
 
