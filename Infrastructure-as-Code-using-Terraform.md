@@ -94,3 +94,17 @@ Terraform has several provisioners which are built-in while providers are discov
 
      }
 
+## Static Credentials, env variables
+
+    provider "aws" {
+        region = "us-east-2"
+        access_key = "ALPHA"
+        secret_key = "BETA"
+    }
+
+    $ export AWS_ACCESS_KEY_ID="ALPHA"
+    $ export AWS_SECRET_ACCESS_KEY="BETA"
+
+
+
+
