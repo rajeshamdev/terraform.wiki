@@ -158,9 +158,12 @@ Resource type and name together serve as an identifier for a given resource and 
 
 ## Variable
 
-Declare all variables in a file, define them in another file and use them. For example: declare them in `variables.tf` file, define them in `terraform.tfvars or any of *.auto.tfvars file.
+1. Declare all variables in a file
+1. Define them in another file and use them.
 
-Variables in be defined in a file OR assign through command line as `terraform apply/plan/refresh -var var=value`.
+For example: declare them in `variables.tf` file, define them in `terraform.tfvars or any of *.auto.tfvars file.
+
+Variables are defined in a file OR assigned through the command line as `terraform apply/plan/refresh -var var=value`. Terraform automatically loads all the files in the current working dir `terraform.tfvars or any of *.auto.tfvars`.
 
 
 
