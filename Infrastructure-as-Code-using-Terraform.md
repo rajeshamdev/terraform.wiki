@@ -84,7 +84,9 @@ Terraform has several provisioners which are built-in while providers are discov
       * Third party providers and provisioners must be manually installed.
 
 
-# Providers
+# Configulation Language (aka HashiCorp Configuration Language or HCL)
+
+## Providers
 
      provider "aws" {
 
@@ -94,7 +96,7 @@ Terraform has several provisioners which are built-in while providers are discov
 
      }
 
-## Static Credentials, env variables, and Shared credential file
+### Static Credentials, env variables, and Shared credential file
 
     By default $HOME/.aws/credentials
 
@@ -115,7 +117,7 @@ Terraform has several provisioners which are built-in while providers are discov
     $ export AWS_SHARED_CREDENTIALs_FILE="/terraform/aws/creds"
 
 
-## Provider Meta - Arguments
+### Provider Meta - Arguments
 
     provider "aws" {
         region  = "us-east-1"
@@ -135,12 +137,12 @@ Terraform has several provisioners which are built-in while providers are discov
 Refer : [AWS list of arguments](https://registry.terraform.io/providers/hashicorp/aws/latest/docs)
 
 
-# Resources
+## Resources
 
 Resouce block describes one or more infrastructure objects such as VPC, EC2 instance, s3 etc. Resources work in conjunction with providers.
 Resource type and name together serve as an identifier for a given resource and must be unique within scope.
 
-## Resource Meta Arguments
+### Resource Meta Arguments
 
 `count, depends_on and for_each` are example of meta argument.
 
