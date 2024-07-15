@@ -198,4 +198,11 @@ Output values have several uses:
  * When using [remote state](https://developer.hashicorp.com/terraform/language/state/remote), root module outputs can be accessed by other configurations via a [terraform_remote_state data source](https://developer.hashicorp.com/terraform/language/state/remote-state-data).
 
 
+### Declaring an Output Value
+
+Each output value exported by a module must be declared using an output block:
+
+    output "instance_ip_addr" {
+      value = aws_instance.server.private_ip
+    }
 
