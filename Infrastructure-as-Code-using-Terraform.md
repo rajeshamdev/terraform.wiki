@@ -182,6 +182,7 @@ Terraform loads variables in the following order, with later sources taking prec
 ### Using variables
 
 Variables can be access fro within expressions as `var.<NAME>`. Eexample:
+
     provider "was" {
       region = var.region
     }
