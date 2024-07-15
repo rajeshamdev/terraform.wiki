@@ -188,5 +188,14 @@ Variables can be access fro within expressions as `var.<NAME>`. Eexample:
     }
 
 
+## Output Values
+
+Output values make information about your infrastructure available on the command line, and can expose information for other Terraform configurations to use. Output values are similar to return values in programming languages.
+
+Output values have several uses:
+ * A child module can use outputs to expose a subset of its resource attributes to a parent module.
+ * A root module can use outputs to print certain values in the CLI output after running terraform apply.
+ * When using [remote state](https://developer.hashicorp.com/terraform/language/state/remote), root module outputs can be accessed by other configurations via a [terraform_remote_state data source](https://developer.hashicorp.com/terraform/language/state/remote-state-data).
+
 
 
